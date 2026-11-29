@@ -1,0 +1,24 @@
+INSOMNIAC: keeps your MacBook awake with the lid closed while AI coding agents work
+(Claude Code, Codex, Gemini CLI, Cursor Agent, Copilot CLI, Aider, OpenCode, Amp and more).
+
+1. Drag Insomniac onto the Applications folder.
+
+2. Open Insomniac from Applications.
+   macOS will say it can't verify the developer, because the app isn't notarized by Apple.
+   Click "Done", then go to System Settings > Privacy & Security,
+   scroll down and click "Open Anyway" next to Insomniac. You only need to do this once.
+
+   (Terminal alternative: xattr -dr com.apple.quarantine /Applications/Insomniac.app)
+
+3. Insomniac lives in the menu bar (top right). There's no Dock icon. Click it and:
+   - Click "Set Up". It asks for your password once. This is what lets it stay
+     awake with the lid closed. It only grants permission to run `pmset disablesleep 0/1`.
+   - Turn on "Launch at login".
+
+Auto mode (default): stays awake while any agent is working, plus 10 minutes, then sleeps normally.
+The panel lists every agent and shows whether it's working or idle.
+On battery at 20% or below, it lets the Mac sleep.
+Don't put the laptop in a bag while it's awake: it can get hot.
+
+Requires macOS 14 (Sonoma) or newer. Works on Apple Silicon and Intel.
+To uninstall: menu > "Remove sleep helper...", Quit, then delete the app.
